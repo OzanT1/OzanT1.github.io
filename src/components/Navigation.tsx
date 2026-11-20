@@ -1,5 +1,3 @@
-import { ArrowUpRight } from 'lucide-react';
-import { projects } from '@/data/projects';
 import { useLanguage } from '@/i18n/LanguageContext';
 import LanguageSwitcher from './LanguageSwitcher';
 
@@ -14,9 +12,9 @@ export default function Navigation() {
         </a>
         <div className="navigation-actions">
           <div className="nav-links">
-            <a href="#projects">{copy.nav.work} <sup>{projects.length}</sup></a>
+            <a href="#projects">{copy.nav.work}</a>
             <a href="#about">{copy.nav.about}</a>
-            <a className="nav-contact" href="#contact">{copy.nav.contact} <ArrowUpRight size={16} aria-hidden="true" /></a>
+            <a href="#contact">{copy.nav.contact}</a>
           </div>
           <LanguageSwitcher />
         </div>

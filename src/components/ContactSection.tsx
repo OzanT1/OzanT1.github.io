@@ -19,13 +19,11 @@ export default function ContactSection() {
   return (
     <section className="contact-section" id="contact" aria-labelledby="contact-heading">
       <div className="page-width">
-        <div className="section-kicker eyebrow"><span>{copy.kicker}</span><span>{copy.note}</span></div>
-        <div className="contact-layout">
-          <h2 id="contact-heading">{copy.firstLine}<br /><em>{copy.emphasis}</em></h2>
-          <div className="contact-copy"><p>{copy.intro}</p><a className="contact-cta" href={`mailto:${email}`}>{copy.talk}<ArrowUpRight size={26} aria-hidden="true" /></a></div>
-        </div>
+        <h2 id="contact-heading">{copy.title}</h2>
         <div className="contact-bottom">
-          <a className="email-address" href={`mailto:${email}`}>{email}</a>
+          <a className="email-address" href={`mailto:${email}`}>
+            {email} <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
           <button className="copy-email" type="button" onClick={copyEmail} aria-label={copy.copyLabel}>
             {copyStatus === 'copied' ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}
             <span>{copyStatus === 'copied' ? copy.copied : copy.copy}</span>

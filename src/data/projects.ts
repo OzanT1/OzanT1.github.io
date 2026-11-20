@@ -50,13 +50,13 @@ export const projects: Project[] = [
   },
   {
     id: 'ecommerce', title: 'E-Commerce System', context: 'Personal project',
-    description: 'An order is more than an API call. I built the authentication, catalog, cart, and payment flows, with queued email processing and Redis caching across a Docker Compose environment.',
+    description: 'I built the authentication, catalog, cart, and payment flows for an e-commerce backend. It uses a queue for email processing and Redis for caching, with Docker Compose to run the services together.',
     tech: ['C# / ASP.NET Core', 'RabbitMQ / Redis', 'PostgreSQL'],
     github: 'https://github.com/OzanT1/ECommerce-Backend-System', visual: 'commerce',
     tr: {
       "title": "E-Ticaret Sistemi",
       "context": "Kişisel proje",
-      "description": "Bir sipariş, tek bir API çağrısından ibaret değil. Kimlik doğrulama, katalog, sepet ve ödeme akışlarını geliştirdim. E-postalar kuyruk üzerinden işleniyor, Redis önbelleklemesi kullanılıyor ve tüm bileşenler Docker Compose ile çalışıyor.",
+      "description": "Bir e-ticaret sisteminin kimlik doğrulama, katalog, sepet ve ödeme akışlarını geliştirdim. E-postalar kuyruk üzerinden işleniyor, önbellek için Redis kullanılıyor ve servisler Docker Compose ile birlikte çalışıyor.",
       "tech": [
         "C# / ASP.NET Core",
         "RabbitMQ / Redis",
@@ -66,14 +66,14 @@ export const projects: Project[] = [
   },
   {
     id: 'maintenance-protocol', title: 'Maintenance Protocol', context: 'Independent project',
-    description: 'An online multiplayer game built around server-authoritative interactions, replicated gameplay, and latency-aware state synchronization. A hands-on exploration of making a shared world behave consistently.',
+    description: 'An online multiplayer game that handles interactions on the server and synchronizes game state across players while accounting for network latency.',
     tech: ['C++', 'Unreal Engine 5', 'Networking'],
     video: 'https://www.youtube.com/watch?v=PClBa2uX1Bw', image: maintenanceImage,
     imageAlt: 'A first-person view inside the industrial science-fiction environment of Maintenance Protocol.',
     tr: {
       "title": "Maintenance Protocol",
       "context": "Bağımsız proje",
-      "description": "Etkileşimlerin sunucu tarafından yönetildiği, oyun durumunun oyuncular arasında eşitlendiği çevrimiçi çok oyunculu bir oyun. Gecikmeyi hesaba katarak ortak bir dünyayı tutarlı biçimde çalıştırmak üzerine bir çalışma.",
+      "description": "Etkileşimleri sunucuda yöneten ve ağ gecikmesini hesaba katarak oyun durumunu oyuncular arasında eşitleyen çevrimiçi çok oyunculu bir oyun.",
       "tech": [
         "C++",
         "Unreal Engine 5",
@@ -168,14 +168,14 @@ export const projects: Project[] = [
   },
   {
     id: 'tasktracker', title: 'TaskTracker', context: 'Personal project',
-    description: 'A complete path from a React form to a database record. Create, edit, complete, and delete tasks, with due-date sorting and persistence through an ASP.NET Core Minimal API.',
+    description: 'A task manager for creating, editing, completing, and deleting tasks. The React interface sorts tasks by due date and saves them to PostgreSQL through an ASP.NET Core Minimal API.',
     tech: ['React', 'ASP.NET Core', 'EF Core / PostgreSQL'],
     github: 'https://github.com/OzanT1/TaskTracker', image: taskImage,
     imageAlt: 'The actual TaskTracker application showing its task form and list.', imageFit: 'contain',
     tr: {
       "title": "TaskTracker",
       "context": "Kişisel proje",
-      "description": "React formundan veritabanı kaydına uzanan bir görev yönetimi uygulaması. ASP.NET Core Minimal API üzerinden görev ekleme, düzenleme, tamamlama ve silme; son tarihe göre sıralama ve kalıcı veri saklama sunuyor.",
+      "description": "Görev ekleme, düzenleme, tamamlama ve silme özellikleri sunan bir görev yönetimi uygulaması. React arayüzü görevleri son tarihe göre sıralıyor ve ASP.NET Core Minimal API üzerinden PostgreSQL’e kaydediyor.",
       "tech": [
         "React",
         "ASP.NET Core",

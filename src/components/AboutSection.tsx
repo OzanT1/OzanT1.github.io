@@ -5,23 +5,20 @@ export default function AboutSection() {
   return (
     <section className="about-section" id="about" aria-labelledby="about-heading">
       <div className="page-width">
-        <div className="section-kicker eyebrow"><span>{copy.kicker}</span><span>Ozan Utku Yılmaz</span></div>
         <div className="about-layout">
           <div className="about-copy">
-            <h2 id="about-heading">{copy.firstLine}<br />{copy.lead}<em>{copy.emphasis}</em></h2>
-            <p className="about-lead">{copy.intro}</p>
-            <p>{copy.firstParagraph}</p>
-            <p>{copy.secondParagraph}</p>
+            <h2 id="about-heading">{copy.title}</h2>
+            <p>{copy.intro}</p>
             <div className="education-note">
-              <span className="small-cross" aria-hidden="true">✳</span>
+              <h3 className="eyebrow">{copy.education}</h3>
               <p><strong>{copy.degree}</strong><br />{copy.university}<br /><span>{copy.honors}</span></p>
             </div>
           </div>
           <div className="experience-list">
-            <p className="eyebrow experience-label">{copy.experience}</p>
+            <h3 className="eyebrow experience-label">{copy.experience}</h3>
             {copy.jobs.map(item => (
               <div className="experience-item" key={item.company}>
-                <div><h3>{item.company}</h3><span>{item.date}</span></div>
+                <div><h4>{item.company}</h4><span>{item.date}</span></div>
                 <p>{item.text}</p>
               </div>
             ))}

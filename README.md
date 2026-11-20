@@ -22,7 +22,7 @@ The preference stays on that device and browser; it is not sent to a server or s
 
 ## Updating content
 
-The project collection is in `src/data/projects.ts`. Each entry has English content and a required `tr` translation. Add or edit an entry there to update the navigation count and project numbering automatically.
+The project collection is in `src/data/projects.ts`. Each entry has English content and a required `tr` translation.
 
 Interface copy and experience in both languages are in `src/i18n/messages.ts`. Styles are in `src/index.css`. Project descriptions and contribution notes are documented in [content sources](docs/content-sources.md).
 
