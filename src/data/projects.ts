@@ -1,3 +1,4 @@
+import hearthImage from '@/assets/projects/hearth.webp';
 import maintenanceImage from '@/assets/projects/Maintenance_Protocol_Image.webp';
 import survivorImage from '@/assets/projects/2nd_Place_—_HorizonAI_Global_Hackathon_2025_Image.webp';
 import shooterImage from '@/assets/projects/Third-Person_Shooter_Game_Image.webp';
@@ -33,6 +34,20 @@ export interface Project extends ProjectCopy {
 
 // One collection, interleaving different problems. Sources: docs/content-sources.md.
 export const projects: Project[] = [
+  {
+    id: 'hearth', title: 'Hearth', context: 'Personal project',
+    description: 'A real-time chat app for communities, with private channels, direct messages, and role-based moderation. Messages are stored in PostgreSQL and delivered live with SignalR. Retried sends avoid duplicates, and chats catch up after a reconnect.',
+    tech: ['React / TypeScript', 'ASP.NET Core / SignalR', 'PostgreSQL / Redis'],
+    github: 'https://github.com/OzanT1/Hearth',
+    image: hearthImage,
+    imageAlt: 'Hearth’s sign-in screen with a sample conversation on the left.',
+    tr: {
+      title: 'Hearth', context: 'Kişisel proje',
+      description: 'Topluluklar için özel kanallar, bire bir mesajlaşma ve role dayalı moderasyon sunan gerçek zamanlı bir sohbet uygulaması. Mesajlar PostgreSQL’de saklanıyor ve SignalR ile anlık iletiliyor. Gönderim tekrarlandığında mesajlar çoğalmıyor, bağlantı yeniden kurulduğunda eksik mesajlar yükleniyor.',
+      tech: ['React / TypeScript', 'ASP.NET Core / SignalR', 'PostgreSQL / Redis'],
+      imageAlt: 'Sol tarafta örnek bir sohbetin yer aldığı Hearth giriş ekranı.',
+    },
+  },
   {
     id: 'ecommerce', title: 'E-Commerce System', context: 'Personal project',
     description: 'An order is more than an API call. I built the authentication, catalog, cart, and payment flows, with queued email processing and Redis caching across a Docker Compose environment.',
