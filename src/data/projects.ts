@@ -69,7 +69,7 @@ export const projects: Project[] = [
     description: 'An online multiplayer game that handles interactions on the server and synchronizes game state across players while accounting for network latency.',
     tech: ['C++', 'Unreal Engine 5', 'Networking'],
     video: 'https://www.youtube.com/watch?v=PClBa2uX1Bw', image: maintenanceImage,
-    imageAlt: 'A first-person view inside the industrial science-fiction environment of Maintenance Protocol.',
+    imageAlt: 'First-person gameplay in Maintenance Protocol showing three players in a science-fiction corridor, two carrying supply crates.',
     tr: {
       "title": "Maintenance Protocol",
       "context": "Bağımsız proje",
@@ -79,7 +79,7 @@ export const projects: Project[] = [
         "Unreal Engine 5",
         "Ağ programlama"
       ],
-      "imageAlt": "Maintenance Protocol’ün endüstriyel bilim kurgu ortamından birinci şahıs görünümü."
+      "imageAlt": "Maintenance Protocol’de bilim kurgu temalı bir koridorda, ikisi malzeme kasası taşıyan üç oyuncunun birinci şahıs bakış açısından görünümü."
     },
   },
   {
